@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #da9c65;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.cartao_container {
+    background-color: antiquewhite;
+    width: 415px;
+    text-align: center;
+    border: 2px solid #8f6541;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.nome-completo {
+    color: #ff7700;
+    font-size: 2.4em;
+    margin-bottom: 15px;
+}
+
+.cargo {
+    color: #854711;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+}
+
+.contato {
+    color: #f98e30;
+    font-size: 0.9em;
+}
